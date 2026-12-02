@@ -2,7 +2,7 @@
 site_name = "TestGraphicsProxyWidget"
 site_url = "https://richelbilderbeek.github.io/TestGraphicsProxyWidget/"
 repo_url = "https://github.com/richelbilderbeek/TestGraphicsProxyWidget"
-edit_uri = "blob/master/docs/"
+edit_uri = "blob/main/docs/"
 
 nav = [
   { "Start" = "README.md"},
